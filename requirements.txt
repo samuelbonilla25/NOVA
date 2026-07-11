@@ -1,0 +1,3 @@
+# Nova no tiene dependencias externas.
+# Usa únicamente la librería estándar de Python 3.8+
+# (json, os, re, random, logging, datetime, dataclasses, typing, unittest).
